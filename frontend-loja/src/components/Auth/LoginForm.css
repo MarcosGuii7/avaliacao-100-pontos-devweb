@@ -1,0 +1,113 @@
+:root {
+  --primary: #FF6500;     /* Laranja KaBuM */
+  --border: #2c3140;
+  --radius: 12px;
+  --surface: #1A1D2A;     /* Card escuro */
+  --shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  --bg: #10121B;          /* Fundo da página */
+  --panel: #2c3140;
+  --text: #ffffff;
+  --muted: #a0a0a0;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  animation: fadeIn 0.6s ease;
+  border: 1px solid var(--border);
+}
+
+.auth-title {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  color: var(--primary);
+}
+
+.auth-form {
+  display: grid;
+  gap: 14px;
+}
+
+.auth-label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.auth-input {
+  padding: 12px 14px;
+  background: #10121B;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  transition: border 0.2s ease;
+}
+
+.auth-input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 6px rgba(255, 101, 0, 0.5);
+}
+
+.auth-button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.auth-button:hover {
+  background: #e65c00;
+  transform: translateY(-2px);
+}
+
+.auth-error {
+  color: tomato;
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+.auth-footer {
+  margin-top: 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.auth-footer a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
